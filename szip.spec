@@ -17,6 +17,11 @@ Group:		System/Libraries
 Url:		https://support.hdfgroup.org/doc_resource/SZIP/
 Source0:	https://support.hdfgroup.org/ftp/lib-external/szip/%{version}/src/szip-%{version}.tar.gz
 Patch0:		%{name}-opt.patch
+BuildRequires:	autoconf
+BuildRequires:	automake
+BuildRequires:	libtool-base
+BuildRequires:	slibtool
+BuildRequires:	make
 BuildRequires:	libtool
 
 %description
