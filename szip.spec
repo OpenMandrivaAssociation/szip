@@ -7,14 +7,14 @@
 Summary:	SZIP - Science Data Lossless Compression library
 Name:		szip
 Version:	2.1.1
-Release:	1
+Release:	2
 %if %{with encoder}
 License:	Free for non-commercial, scientific use only in HDF software
 %else
 License:	Free for use in HDF software
 %endif
 Group:		System/Libraries
-Url:		https://support.hdfgroup.org/doc_resource/SZIP/
+Url:		https://docs.hdfgroup.org/archive/support/doc_resource/SZIP/index.html
 Source0:	https://support.hdfgroup.org/ftp/lib-external/szip/%{version}/src/szip-%{version}.tar.gz
 Patch0:		%{name}-opt.patch
 BuildRequires:	autoconf
